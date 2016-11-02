@@ -1,4 +1,4 @@
-#DBSQLiteOpenHelper
+#DBSQLiteOpenHelper             // SQLite로 다시 분류하여 작성 
 푸드트럭과 지도 데이터를 관리할 데이터베이스의 생성, 버전을 관리하는 클래스 
 
 SQLiteOpenHelper를 상속한다.
@@ -16,5 +16,12 @@ version 매개변수로 구분한다.
 helper = db.getWritableDatabase();
 // db에 읽고 쓸수 있는 권한을 가져오는 메서드 getReadableDatabase()는 '읽기'만 가능함
 db의 권한 얻어오면서 해당 db가 존재 하지 않으면 helper의 onCreate 메서드 실행됨.
+
+***
+#Bitmap Handling
+***
+#
+
+
 
 
